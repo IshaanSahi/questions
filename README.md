@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0705-design-hashset](https://github.com/IshaanSahi/questions/tree/master/0705-design-hashset) |
 | [0735-asteroid-collision](https://github.com/IshaanSahi/questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/IshaanSahi/questions/tree/master/0739-daily-temperatures) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/IshaanSahi/questions/tree/master/0846-hand-of-straights) |
 | [0907-sum-of-subarray-minimums](https://github.com/IshaanSahi/questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/IshaanSahi/questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0085-maximal-rectangle](https://github.com/IshaanSahi/questions/tree/master/0085-maximal-rectangle) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/IshaanSahi/questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/IshaanSahi/questions/tree/master/0542-01-matrix) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
 |  |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/IshaanSahi/questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/IshaanSahi/questions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0222-count-complete-tree-nodes](https://github.com/IshaanSahi/questions/tree/master/0222-count-complete-tree-nodes) |
 | [0349-intersection-of-two-arrays](https://github.com/IshaanSahi/questions/tree/master/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/IshaanSahi/questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/IshaanSahi/questions/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Tree
@@ -344,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0662-maximum-width-of-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/IshaanSahi/questions/tree/master/0669-trim-a-binary-search-tree) |
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
@@ -370,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0655-print-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0655-print-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
@@ -403,11 +409,13 @@ A collection of LeetCode questions to ace the coding interview!
 ## Union-Find
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/IshaanSahi/questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Shortest Path
@@ -428,4 +436,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/IshaanSahi/questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
