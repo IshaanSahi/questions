@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/IshaanSahi/questions/tree/master/0449-serialize-and-deserialize-bst) |
 | [3498-reverse-degree-of-a-string](https://github.com/IshaanSahi/questions/tree/master/3498-reverse-degree-of-a-string) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/IshaanSahi/questions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Sliding Window
 |  |
 | ------- |
