@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Breadth-First Search
 |  |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
@@ -402,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0210-course-schedule-ii](https://github.com/IshaanSahi/questions/tree/master/0210-course-schedule-ii) |
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/IshaanSahi/questions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Topological Sort
 |  |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
