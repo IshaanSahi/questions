@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0735-asteroid-collision](https://github.com/IshaanSahi/questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/IshaanSahi/questions/tree/master/0739-daily-temperatures) |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/IshaanSahi/questions/tree/master/0827-making-a-large-island) |
 | [0846-hand-of-straights](https://github.com/IshaanSahi/questions/tree/master/0846-hand-of-straights) |
 | [0907-sum-of-subarray-minimums](https://github.com/IshaanSahi/questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/IshaanSahi/questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/IshaanSahi/questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0542-01-matrix](https://github.com/IshaanSahi/questions/tree/master/0542-01-matrix) |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/IshaanSahi/questions/tree/master/0827-making-a-large-island) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
 |  |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/IshaanSahi/questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0743-network-delay-time](https://github.com/IshaanSahi/questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/IshaanSahi/questions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/IshaanSahi/questions/tree/master/0827-making-a-large-island) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/IshaanSahi/questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
@@ -414,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/IshaanSahi/questions/tree/master/0778-swim-in-rising-water) |
+| [0827-making-a-large-island](https://github.com/IshaanSahi/questions/tree/master/0827-making-a-large-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/IshaanSahi/questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/IshaanSahi/questions/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
